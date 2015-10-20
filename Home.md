@@ -7,6 +7,6 @@ The Cloudogu ecosystem consists of a set of tools, each of them contained in the
 * Set up all provided docker containers on your machine by running `./install.sh`.
 
 **Prerequisites:**
-* Runs best on Debian- or Ubuntu-based operating systems.
+* Runs best on Debian- or Ubuntu-based operating systems. Ubuntu 14.04 (Trusty Tahr) is used in the virtual machine.
 * Vagrant: [vagrantup.com](https://www.vagrantup.com/)
 * Docker: [docker.com](https://www.docker.com/)
