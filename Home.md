@@ -1,7 +1,9 @@
 ## Welcome to the Cloudogu ecosystem! ##
 
+The Cloudogu ecosystem consists of a set of tools, each of them contained in their own Docker container.
+
 **Get started:**
-* Create a virtual machine running the ecosystem by simply typing `vagrant up` and, after it has started, `vagrant reload`  or 
+* Create a [virtual machine](https://github.com/cloudogu/ecosystem/wiki/Virtual-machine) running the ecosystem by simply typing `vagrant up` and, after it has started, `vagrant reload`  or 
 * Set up all provided docker containers on your machine by running `./install.sh`.
 
 **Prerequisites:**
