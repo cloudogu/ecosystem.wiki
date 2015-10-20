@@ -1,5 +1,8 @@
 ## Ecosystem in a virtual machine ##
+### Prerequisites: ###
+* Vagrant installed
 
+### Setup ###
 * Checkout the repository
 * `cd` into the directory (e.g. `cd ecosystem`)
 * type `vagrant up`
