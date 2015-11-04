@@ -14,3 +14,4 @@ The Cloudogu ecosystem consists of a set of tools, each of them contained in the
 
 Docker startup mechanism:
 * Docker daemon is started on boot via the /etc/init/docker.conf Upstart script.
+*
