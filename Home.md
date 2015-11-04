@@ -10,3 +10,7 @@ The Cloudogu ecosystem consists of a set of tools, each of them contained in the
 * Runs best on Debian- or Ubuntu-based operating systems. Ubuntu 14.04 (Trusty Tahr) is used in the virtual machine.
 * Vagrant: [vagrantup.com](https://www.vagrantup.com/)
 * Docker: [docker.com](https://www.docker.com/)
+
+
+Docker startup mechanism:
+* Docker daemon is started on boot via the /etc/init/docker.conf Upstart script.
