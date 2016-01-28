@@ -3,8 +3,8 @@
 The Cloudogu ecosystem consists of a set of tools, each of them encapsulated in their own Docker container.
 
 **Get started:**
-* Create a [virtual machine](https://github.com/cloudogu/ecosystem/wiki/Virtual-machine) running the ecosystem by simply typing `vagrant up` or
-* Set up all provided docker containers on your machine by running `./install.sh`.
+* Option 1: Create a [virtual machine](https://github.com/cloudogu/ecosystem/wiki/Virtual-machine) running the ecosystem by simply typing `vagrant up`
+* Option 2: Set up all provided docker containers on your machine by running `./install.sh`.
 
 **Prerequisites:**
 * Runs best on Debian- or Ubuntu-based operating systems. Ubuntu 14.04 (Trusty Tahr) is used in the virtual machine.
