@@ -15,3 +15,4 @@ The Cloudogu ecosystem consists of a set of tools, each of them encapsulated in 
 Startup mechanism:
 * Docker daemon is started on boot via the /etc/init/docker.conf Upstart script.
 * All docker containers are started (based on their dependencies) via /etc/init/ces-\<name\>.conf scripts.
+* Containers which are marked as 'webapps' in their Dockerfile (via 'ENV SERVICE_TAGS webapp') are available via `http://<hostIP>/<containername>` after bootup.
