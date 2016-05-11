@@ -4,9 +4,9 @@
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | SCM |  | ✓ |  |  |  |  |
 | Jenkins |  | NO |  |  |  |  |
-| SonarQube |  | YES |  |  |  |  |
-| Redmine |  | YES |  |  | YES |  |
-| Nexus |  | YES |  |  |  |  |
-| UserADM |  | YES |  |  |  |  |
+| SonarQube |  | ✓ |  |  |  |  |
+| Redmine |  | ✓ |  |  | ✓ |  |
+| Nexus |  | ✓ |  |  |  |  |
+| UserADM |  | ✓ |  |  |  |  |
 | Cockpit |  |  |  |  |  |  |
 |  |  | see issue #85 |  |  |  |  |
