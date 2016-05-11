@@ -5,7 +5,7 @@
 | SCM |  | YES |  |  |  |  |
 | Jenkins |  |  |  |  |  |  |
 | SonarQube |  | YES |  |  |  |  |
-| Redmine |  | YES |  |  |  |  |
+| Redmine |  | YES |  |  | YES |  |
 | Nexus |  | YES |  |  |  |  |
 | UserADM |  | YES |  |  |  |  |
 | Cockpit |  |  |  |  |  |  |
