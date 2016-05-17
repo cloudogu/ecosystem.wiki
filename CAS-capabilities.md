@@ -7,5 +7,5 @@
 | SonarQube |  | ✓ |  |  |  |  |
 | Redmine |  | ✓ |  |  | ✓ |  |
 | Nexus |  | ✓ |  |  |  |  |
-| UserADM |  | ✓ |  |  |  |  |
+| UserMGT |  | ✓ |  |  |  |  |
 | Cockpit |  |  |  |  |  |  |
