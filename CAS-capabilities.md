@@ -3,10 +3,9 @@
 | Tool  | CAS workflow | REST API u+p | REST token/API key | Single Sign Out | Groups | User attributes |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | SCM |  | ✓ |  |  |  |  |
-| Jenkins |  | NO |  |  |  |  |
+| Jenkins |  | × |  |  |  |  |
 | SonarQube |  | ✓ |  |  |  |  |
 | Redmine |  | ✓ |  |  | ✓ |  |
 | Nexus |  | ✓ |  |  |  |  |
 | UserADM |  | ✓ |  |  |  |  |
 | Cockpit |  |  |  |  |  |  |
-|  |  | see issue #85 |  |  |  |  |
