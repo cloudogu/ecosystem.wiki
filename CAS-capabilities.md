@@ -4,10 +4,10 @@
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | SCM |  | ✓ |  |  |  |  |
 | Jenkins |  |  |  |  |  |  |
-| SonarQube |  | ✓ |  |  |  |  |
+| SonarQube | × | ✓ |  |  |  |  |
 | Redmine | × | ✓ |  |  | ✓ |  |
 | Nexus |  | ✓ |  |  |  |  |
 | UserMgt |  | ✓ |  |  |  |  |
 | Cockpit |  |  |  |  |  |  |
 Not working:
-- Login to usermgt, logout of usermgt, redmine not logged out
+- Login to UserMgt, logout of UserMgt, Redmine & SonarQube not logged out
