@@ -6,7 +6,7 @@
 | Redmine | ✓ | ✓ |  | × | ✓ |  |
 | SCM | ✓ | ✓ |  |  |  |  |
 | SonarQube | ✓ | ✓ |  | × |  |  |
-| Nexus |  | ✓ |  |  |  |  |
+| Nexus | ✓ | ✓ |  |  |  |  |
 | UserMgt | ✓ | ✓ |  |  |  |  |
 | Cockpit |  |  |  |  |  |  |
 Not working:
@@ -15,3 +15,4 @@ Not working:
 - Login to Redmine, logout of Redmine, SonarQube not logged out
 - Login to SCM, logout of SCM, Redmine & SonarQube not logged out
 - Login to SonarQube, logout of SonarQube, Redmine not logged out
+- Login to Nexus, logout of Nexus, Redmine & SonarQube not logged out
