@@ -2,11 +2,11 @@
 
 | Tool  | CAS workflow | REST API u+p | REST token/API key | Single Sign Out | Groups | User attributes |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Jenkins | ✓ |  |  | ✓ | ? | ✓ |
+| Jenkins | ✓ |  |  | ✓ | × | ✓ |
 | Redmine | ✓ | ✓ |  | × | ✓ | ✓ |
 | SCM | ✓ | ✓ |  | ✓ | ✓ | ✓ |
-| SonarQube | ✓ | ✓ |  | × | ? | ✓ |
-| Nexus | ✓ | ✓ |  | ✓ |  | × |
+| SonarQube | ✓ | ✓ |  | × | × | ✓ |
+| Nexus | ✓ | ✓ |  | ✓ | × | × |
 | UserMgt | ✓ | ✓ |  | ✓ | - | - |
 | Cockpit |  |  |  |  |  |  |
 Not working:
@@ -14,3 +14,4 @@ Not working:
 - Name & E-Mail configured in UserMgt are not imported to Nexus profile
 - Jenkins group mapping only for admingroup yet
 - SonarQube group mapping only for admingroup yet
+- Nexus group mapping only for admingroup yet
