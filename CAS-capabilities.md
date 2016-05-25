@@ -5,8 +5,9 @@
 | SCM |  | ✓ |  |  |  |  |
 | Jenkins |  |  |  |  |  |  |
 | SonarQube |  | ✓ |  |  |  |  |
-| Redmine |  | ✓ |  |  | ✓ |  |
+| Redmine | × | ✓ |  |  | ✓ |  |
 | Nexus |  | ✓ |  |  |  |  |
 | UserMgt |  | ✓ |  |  |  |  |
 | Cockpit |  |  |  |  |  |  |
-×
+Not working:
+- Login to usermgt, logout of usermgt, redmine not logged out
