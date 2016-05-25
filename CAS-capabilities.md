@@ -2,12 +2,12 @@
 
 | Tool  | CAS workflow | REST API u+p | REST token/API key | Single Sign Out | Groups | User attributes |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Jenkins |  |  |  |  |  |  |
+| Jenkins | ✓ |  |  |  |  |  |
 | Redmine |  | ✓ |  | × | ✓ |  |
 | SCM |  | ✓ |  |  |  |  |
 | SonarQube |  | ✓ |  | × |  |  |
 | Nexus |  | ✓ |  |  |  |  |
-| UserMgt |  | ✓ |  |  |  |  |
+| UserMgt | ✓ | ✓ |  |  |  |  |
 | Cockpit |  |  |  |  |  |  |
 Not working:
 - Login to UserMgt, logout of UserMgt, Redmine & SonarQube not logged out
