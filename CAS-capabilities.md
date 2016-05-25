@@ -5,7 +5,7 @@
 | Jenkins | ✓ |  |  |  |  | ✓ |
 | Redmine | ✓ | ✓ |  | × | ✓ | ✓ |
 | SCM | ✓ | ✓ |  |  | ✓ | ✓ |
-| SonarQube | ✓ | ✓ |  | × |  |  |
+| SonarQube | ✓ | ✓ |  | × |  | ✓ |
 | Nexus | ✓ | ✓ |  |  |  | × |
 | UserMgt | ✓ | ✓ |  |  |  | - |
 | Cockpit |  |  |  |  |  |  |
