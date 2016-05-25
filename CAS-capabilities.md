@@ -13,3 +13,4 @@ Not working:
 - Login to UserMgt, logout of UserMgt, Redmine & SonarQube not logged out
 - Login to Jenkins, logout of Jenkins, Redmine & SonarQube not logged out
 - Login to Redmine, logout of Redmine, SonarQube not logged out
+- Login to SCM, logout of SCM, Redmine & SonarQube not logged out
