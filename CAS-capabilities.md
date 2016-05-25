@@ -5,7 +5,7 @@
 | Jenkins | ✓ |  |  | ✓ | ? | ✓ |
 | Redmine | ✓ | ✓ |  | × | ✓ | ✓ |
 | SCM | ✓ | ✓ |  | ✓ | ✓ | ✓ |
-| SonarQube | ✓ | ✓ |  | × |  | ✓ |
+| SonarQube | ✓ | ✓ |  | × | ? | ✓ |
 | Nexus | ✓ | ✓ |  | ✓ |  | × |
 | UserMgt | ✓ | ✓ |  | ✓ | - | - |
 | Cockpit |  |  |  |  |  |  |
@@ -13,3 +13,4 @@ Not working:
 - Login to X, logout of X, Redmine & SonarQube not logged out
 - Name & E-Mail configured in UserMgt are not imported to Nexus profile
 - Jenkins group mapping only for admingroup yet
+- SonarQube group mapping only for admingroup yet
