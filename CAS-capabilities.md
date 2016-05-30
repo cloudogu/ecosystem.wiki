@@ -6,7 +6,7 @@
 | Redmine | ✓ | ✓ | ✓ | × | ✓ | ✓ |
 | SCM | ✓ | ✓ | - | ✓ | ✓ | ✓ |
 | SonarQube | ✓ | ✓ |  | × | ✓ | ✓ |
-| Nexus | ✓ | ✓ |  | ✓ | ✓ | × |
+| Nexus | ✓ | ✓ | ✓ | ✓ | ✓ | × |
 | UserMgt | ✓ | ✓ |  | ✓ | - | - |
 | Cockpit |  |  |  |  |  |  |
 Not working:
