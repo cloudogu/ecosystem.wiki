@@ -2,7 +2,7 @@
 
 | Tool  | CAS workflow | REST API u+p | REST token/API key | Single Sign Out | Groups* | User attributes |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Jenkins | ✓ |  |  | ✓ | × | ✓ |
+| Jenkins | ✓ |  |  | ✓ | ✓ | ✓ |
 | Redmine | ✓ | ✓ | ✓ | × | ✓ | ✓ |
 | SCM | ✓ | ✓ |  | ✓ | ✓ | ✓ |
 | SonarQube | ✓ | ✓ |  | × | × | ✓ |
@@ -15,4 +15,4 @@ Not working:
 - SonarQube group mapping only for admingroup yet
 - Nexus group mapping only for admingroup yet
 
-* Group mappings don't always appear in the dogu, but their access rights do work.
+*Group mappings don't always appear in the dogu, but their access rights do work.
