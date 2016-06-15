@@ -10,7 +10,7 @@
 | UserMgt | ✓ | ✓ | - | ✓ | - | - |
 | Cockpit |  |  |  |  |  |  |
 Not working:
-- Login to X, logout of X, Redmine & SonarQube not logged out
+- Login to X, logout of X, SonarQube not logged out
 - Name & E-Mail configured in UserMgt are not imported to Nexus profile
 
 *Group mappings don't always appear in the dogu, but their access rights do work.
