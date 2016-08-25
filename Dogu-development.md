@@ -11,6 +11,7 @@ For additional resources of the new dogu, a `resources` folder can be created.
  * For Java-based applications use the cloudogu `java` base image
  * For other applications use the cloudogu `base` base image
  * If your dogu is a web application, add the line `ENV SERVICE_TAGS webapp`. This will lead to the appearance of your dogu in the warp menu.
+ * Copy your resources to the dogu, if necessary
  * Please include `MAINTAINER` information
 
 #### dogu.json
