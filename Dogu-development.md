@@ -16,11 +16,11 @@ For additional resources of the new dogu, a `resources` folder can be created.
 #### dogu.json
  * Name: The name of the new dogu
  * Version: The version of the new dogu
- * DisplayName: 
- * Description: 
- * Url: 
+ * DisplayName: Full name of this dogu
+ * Description: Short description of the software in this dogu
+ * Url: Official website of the software in this dogu
  * Category: 
- * Tags (JSON array): 
+ * Tags (JSON array): One-word tags related with this dogu
  * ExposedCommands (JSON array):
  * HealthChecks (JSON array):
  * Volumes (JSON array): Directories in the ecosystem, which are also accessible from inside the dogu
