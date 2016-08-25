@@ -19,7 +19,7 @@ For additional resources of the new dogu, a `resources` folder can be created.
  * Version: The version of the new dogu
  * DisplayName: Full name of this dogu
  * Description: Short description of the software in this dogu
- * Category: The ecosystem category your dogu fits into. Possible options so far: `Development Apps`, `Administration Apps` and `Base`
+ * Category: The ecosystem category your dogu fits into. Possible options so far: `Development Apps`, `Administration Apps`, `Documentation` and `Base`
  * Tags (JSON array): One-word tags related with this dogu
  * Logo: Link to logo image for this application
  * Url: Official website of the software in this dogu
@@ -32,6 +32,7 @@ For additional resources of the new dogu, a `resources` folder can be created.
 
 #### startup.sh
  * Create or modify files and directories if necessary
+ * Run commands necessary at first or every start
  * add a command to start your application at the end of the file
 
 ### 3. Create your dogu
