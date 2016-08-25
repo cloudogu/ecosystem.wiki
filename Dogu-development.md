@@ -6,11 +6,31 @@
 
 For additional resources of the new dogu, a `resources` folder can be created.
 #### 2. Fill those files with content
- * Dockerfile
- * dogu.json
- * startup.sh
+* Dockerfile
+ * Guidelines for writing Dockerfiles can be found [here](https://docs.docker.com/engine/reference/builder/) and [here](https://docs.docker.com/engine/userguide/eng-image/dockerfile_best-practices/). 
+ * For Java-based applications use the cloudogu `java` base image
+ * For other applications use the cloudogu `base` base image
+ * Please include `MAINTAINER` information
+* dogu.json
+  * Name: The name of the new dogu
+  * Version: The version of the new dogu
+  * DisplayName: 
+  * Description: 
+  * Url: 
+  * Category: 
+  * Tags (JSON array): 
+  * ExposedCommands (JSON array):
+  * HealthChecks (JSON array):
+  * Volumes (JSON array): Directories in the ecosystem, which are also accessible from inside the dogu
+  * 
+  * 
+* startup.sh
+ * 
+ * 
 
-#### 3. Test your dogu
+#### 3. Create your dogu
  * Start up ecosystem
  * Go to /vagrant/containers/'newDoguName'
  * Type `cesapp build 'newDoguName'`
+ * If the dogu is successfully built, type `docker start 'newDoguName'`
+ * Test your dogu
