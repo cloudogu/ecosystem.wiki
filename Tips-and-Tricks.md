@@ -1,6 +1,6 @@
 ## .vagrant.rb
 
-With the .vagrant.rb file placed in the root of the ecosystem repository, it is possible to change nearly everything which was defined in the Vagrantfile. This useful for settings which are machine or developer related e.g.:
+With the .vagrant.rb file placed in the root of the ecosystem repository, it is possible to change nearly everything which was defined in the Vagrantfile. This is useful for settings which are machine or developer related e.g.:
 
 ```ruby
 # -*- mode: ruby -*-
