@@ -14,18 +14,18 @@ For additional resources of the new dogu, a `resources` folder can be created.
  * Please include `MAINTAINER` information
 
 #### dogu.json
-  * Name: The name of the new dogu
-  * Version: The version of the new dogu
-  * DisplayName: 
-  * Description: 
-  * Url: 
-  * Category: 
-  * Tags (JSON array): 
-  * ExposedCommands (JSON array):
-  * HealthChecks (JSON array):
-  * Volumes (JSON array): Directories in the ecosystem, which are also accessible from inside the dogu
-  * 
-  * 
+ * Name: The name of the new dogu
+ * Version: The version of the new dogu
+ * DisplayName: 
+ * Description: 
+ * Url: 
+ * Category: 
+ * Tags (JSON array): 
+ * ExposedCommands (JSON array):
+ * HealthChecks (JSON array):
+ * Volumes (JSON array): Directories in the ecosystem, which are also accessible from inside the dogu
+ * 
+ * 
 
 #### startup.sh
  * 
