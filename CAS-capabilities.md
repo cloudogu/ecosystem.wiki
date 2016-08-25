@@ -1,4 +1,4 @@
-# CAS capabilities in Cloudogu
+## CAS capabilities in Cloudogu
 
 | Tool  | CAS workflow | REST API u+p | REST token/API key | Single Sign Out | Groups* | User attributes |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
