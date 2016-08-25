@@ -1,18 +1,19 @@
 ## How to create a dogu
-#### 1. Create a new directory (/ecosystem/containers/'newDoguName') and place these essential files into it:
+### 1. Create a new directory (/ecosystem/containers/'newDoguName') and place these essential files into it:
  * `Dockerfile` --> Creation of the Docker image of your new dogu
  * `dogu.json` --> important dogu configuration information
  * `startup.sh` --> commands executed at every start of the dogu
 
 For additional resources of the new dogu, a `resources` folder can be created.
-#### 2. Fill those files with content
-* Dockerfile
+### 2. Fill those files with content
+#### Dockerfile
  * Guidelines for writing Dockerfiles can be found [here](https://docs.docker.com/engine/reference/builder/) and [here](https://docs.docker.com/engine/userguide/eng-image/dockerfile_best-practices/). 
  * For Java-based applications use the cloudogu `java` base image
  * For other applications use the cloudogu `base` base image
  * If your dogu is a web application, add the line `ENV SERVICE_TAGS webapp`. This will lead to the appearance of your dogu in the warp menu.
  * Please include `MAINTAINER` information
-* dogu.json
+
+#### dogu.json
   * Name: The name of the new dogu
   * Version: The version of the new dogu
   * DisplayName: 
@@ -25,11 +26,12 @@ For additional resources of the new dogu, a `resources` folder can be created.
   * Volumes (JSON array): Directories in the ecosystem, which are also accessible from inside the dogu
   * 
   * 
-* startup.sh
+
+#### startup.sh
  * 
  * 
 
-#### 3. Create your dogu
+### 3. Create your dogu
  * Start up ecosystem
  * Go to /vagrant/containers/'newDoguName'
  * Type `cesapp build 'newDoguName'`
