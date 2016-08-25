@@ -18,18 +18,20 @@ For additional resources of the new dogu, a `resources` folder can be created.
  * Version: The version of the new dogu
  * DisplayName: Full name of this dogu
  * Description: Short description of the software in this dogu
- * Url: Official website of the software in this dogu
- * Category: 
+ * Category: The ecosystem category your dogu fits into. Possible options so far: `Development Apps`, `Administration Apps` and `Base`
  * Tags (JSON array): One-word tags related with this dogu
+ * Logo: Link to logo image for this application
+ * Url: Official website of the software in this dogu
+ * Image: Path to the image in the cloudogu registry
+ * Dependencies (JSON array): List of dogus this dogu depends on
  * ExposedCommands (JSON array):
- * HealthChecks (JSON array):
+ * HealthChecks (JSON array): 
  * Volumes (JSON array): Directories in the ecosystem, which are also accessible from inside the dogu
- * 
- * 
+ * ServiceAccounts (JSON array): 
 
 #### startup.sh
- * 
- * 
+ * Create or modify files and directories if necessary
+ * add a command to start your application at the end of the file
 
 ### 3. Create your dogu
  * Start up ecosystem
