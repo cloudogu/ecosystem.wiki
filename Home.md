@@ -10,6 +10,7 @@ The Cloudogu ecosystem consists of a set of tools, each of them encapsulated in 
 * Runs best on Debian- or Ubuntu-based operating systems. Ubuntu 14.04 (Trusty Tahr) is used in the virtual machine.
 * Vagrant: [vagrantup.com](https://www.vagrantup.com/)
 * Docker: [docker.com](https://www.docker.com/)
+* If you want to run Cloudogu on a virtual server, make sure your server supports nested virtualization (not recommended because of weak performance)
 
 
 Startup mechanism:
